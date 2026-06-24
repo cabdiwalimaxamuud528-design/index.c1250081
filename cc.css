@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(231, 174, 105);
+}
+table{
+    background-color: rgb(242, 234, 218);
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid rgb(41, 3, 3);
+    box-shadow: 1px 1px 10px rgb(215, 26, 26);
+    width: 90vw;
+    height: 80vh;
+   
+   font-size: 25px;
+   text-transform:capitalize ;
+    
+}
+th{
+    background-color: rgb(72, 12, 201);
+    color: rgb(146, 17, 17);
+    padding: 5px;
+}
+tr{ border: 0.5px solid rgb(41, 3, 3);
+    padding: 5px;
+    
+ 
+
+}
+td:nth-of-type(even){
+
+text-align: center;
+color: brown;
+}
+th:hover{
+    background-color: rgb(11, 239, 129);
+    color: rgb(255, 253, 253);
+    
+}
+td:nth-of-type(1,7){
+    background-color: rgb(11, 239, 129);
+    
+}
+tr:hover{
+    background-color: rgb(155, 164, 160);
+}
+tr:nth-of-type(2){background-color: rgb(195, 150, 150);
+    text-align: center;
+    text-transform: capitalize;
+    
+}
+tr:nth-of-type(7){background-color: rgb(159, 122, 122);
+    text-align: center;
+    text-transform: capitalize;
+    
+}
+caption{
+    font-size: 40px;
+    text-shadow: 5px 5px 8px red ;
+    text-transform : uppercase;
+    color: white;
+
+}
